@@ -1,0 +1,12 @@
+# Google Agent Development Kit
+google-adk>=0.1.0
+
+# Alternative: If google-adk is not available, use these:
+# google-generativeai>=0.3.0
+# vertexai>=1.38.0
+
+# HTTP Client for API integrations
+requests>=2.31.0
+
+# Environment variables
+python-dotenv>=1.0.0
